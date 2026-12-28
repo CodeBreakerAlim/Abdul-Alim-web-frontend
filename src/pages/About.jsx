@@ -36,7 +36,7 @@ function About() {
         <div className="grid items-center gap-12 md:grid-cols-2">
           {/* বাম পাশ: ছবি */}
           <div className="flex justify-center">
-            <div className="h-400 w-72 overflow-hidden  border-4 border-indigo-500 p-1 md:h-80 md:w-80">
+            <div className="h-75 w-full  overflow-hidden  border-4 border-indigo-500 p-1 md:h-80 md:w-80">
               <img src={alim_laptop} alt="Abdul Alim" className="h-full w-full  object-cover" />
             </div>
           </div>
